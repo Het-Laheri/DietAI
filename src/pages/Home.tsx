@@ -354,16 +354,17 @@ export default function Home() {
               <div className="relative rounded-3xl overflow-hidden shadow-2xl shadow-orange-500/10 border-8 border-stone-50 max-w-md w-full">
                 <img
                   src="/doctor.jpg"
-                  alt="Clinical Dietitian & Founder"
+                  alt="Jyoti Bhatt — Clinical Dietitian & Founder"
                   className="w-full h-auto object-cover aspect-[4/5] object-top"
                 />
                 <div className="absolute bottom-0 left-0 right-0 bg-white/95 backdrop-blur-md p-6 border-t border-stone-100 shadow-md">
-                  <div className="flex items-center justify-between">
+                  <div className="flex items-center justify-between gap-3">
                     <div>
-                      <p className="text-stone-900 font-black text-xl leading-tight">Welcome to NutriSnap!</p>
+                      <p className="text-stone-900 font-black text-xl leading-tight">Jyoti Bhatt</p>
+                      <p className="text-stone-600 text-xs font-semibold mt-0.5">Welcome to NutriSnap!</p>
                       <p className="text-orange-600 text-xs font-bold mt-1">14+ Years in Clinical Nutrition & Dietetics</p>
                     </div>
-                    <span className="px-2.5 py-1 bg-emerald-50 text-emerald-700 text-[10px] font-black uppercase tracking-wider rounded-full border border-emerald-200">
+                    <span className="shrink-0 px-2.5 py-1 bg-emerald-50 text-emerald-700 text-[10px] font-black uppercase tracking-wider rounded-full border border-emerald-200">
                       RD Honorary
                     </span>
                   </div>
